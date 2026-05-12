@@ -2,7 +2,7 @@
 
 > Visualising the mathematical object that encodes everything about a financial path — and nobody has ever rendered it.
 
-![Path Signature Tensor Flow](signature_tensor_flow.png)
+![Path Signature Tensor Flow](outputs/signature_tensor_flow.png)
 
 ## What is this
 
